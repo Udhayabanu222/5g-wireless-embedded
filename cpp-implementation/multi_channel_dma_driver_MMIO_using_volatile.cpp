@@ -85,7 +85,7 @@ int main(void)
 {
     static constexpr uint32_t DMA_CH_STAT_IDLE = 0;
     static constexpr uint32_t DMA_CH_STAT_BUSY = 1;
-    DmaChReg simulator_reg[DmaChDriver::NUM_CH];
+    DmaChReg simulator_reg[DmaChDriver::NUM_CH]{};
     DmaChDriver dma_drv(&simulator_reg[0]);
 
     uint32_t src = 0x20001000u;
